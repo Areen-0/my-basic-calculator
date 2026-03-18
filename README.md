@@ -1,26 +1,30 @@
 AREEN's Calculator
 A simple and elegant calculator built with Python's tkinter library.
 Perfect for basic arithmetic operations 
+This project is simple and was created solely for the purpose of experimenting with Classes in Python.
+
 
 ![Image description](screenshot.png)
 
-Features
-Simple and elegant interface
 
-Clear display screen
+✨ Features
+🔢 Basic arithmetic operations: addition, subtraction, multiplication, division.
 
-Basic number and operation buttons
+⚙️ Parentheses () support for operation priority.
 
-Parentheses to control calculation order
+🧹 Clear button C to reset.
 
-Clear all button (C)
+⌫ Backspace button ⌫ to delete the last character.
 
-Backspace button (⌫)
+🚫 Error handling (displays "Error" for invalid expressions).
 
-Instant calculation (=)
+🎨 Simple interface with dark and elegant colors.
 
-Error handling (displays "Error" for invalid expressions)
+🛠️Technologies Used
+Python 3.x
+Tkinter
 
-Fixed window size (not resizable)
+💡 This project is simple and was built just to experiment with Classes in Python and to organize code in an object‑oriented way. It is not a fully‑fledged project, but rather an educational exercise to understand how classes and GUIs work together.
 
-Smart startup (shows 0 by default)
+⭐ Show Your Support
+If you like this project, please give it a star on GitHub – it helps others discover it!
